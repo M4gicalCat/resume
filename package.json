@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer": "^24.36.1"
+  },
+  "type": "module",
+  "scripts": {
+    "pdf": "node index.js"
+  }
+}
