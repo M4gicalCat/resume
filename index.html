@@ -14,7 +14,7 @@
       font-family: jetBrainsMono, sans-serif;
       background: #001111;
       color: #fff;
-      /* font-size: 14px; */
+      font-size: 14px;
       --icon-size: 1.5em;
     }
 
@@ -27,6 +27,7 @@
       display: grid;
       grid-template-columns: 1fr 3fr;
       grid-template-rows: auto auto;
+      min-height: 100%;
     }
 
     #info {
@@ -45,9 +46,9 @@
 
     #left {
       background: #003333;
+      color: #fff;
       grid-column: 1 / 1;
       grid-row: 2 / 2;
-      min-height: 1000px;
       padding-left: 1rem;
     }
 
@@ -56,6 +57,10 @@
       grid-row: 2 / 2;
       min-height: 1000px;
       padding: 0 1rem;
+    }
+
+    #about-me {
+      text-align: justify;
     }
 
     ul {
@@ -362,10 +367,10 @@
   </section>
   <section id="main">
     <h3>À propos de moi</h3>
-    <div>
+    <div id="about-me">
       Développeur backend confirmé, j'accompagne le produit depuis la définition du besoin jusqu'à son déploiement.
       Je suis convaincu que la compréhension du besoin métier aide à façonner un projet et à apporter des solutions techniques appropriées.
-      Je suis animé par la qualité du code et le partage de compétences dans un but d'amélioration personnelle et collective continue.
+      Mes motivations principales sont la qualité du code et le partage de compétences, qui permettent une amélioration personnelle et collective continue.
       Je cherche à rendre mes services à disposition de projets ambitieux et exigeants.
     </div>
     <h3>Formation</h3>
