@@ -3,7 +3,7 @@ import express from 'express';
 import * as path from "node:path";
 
 const app = express();
-app.use(express.static(path.resolve('.')));
+app.use(express.static(path.resolve('public')));
 
 const server = app.listen(3000);
 
