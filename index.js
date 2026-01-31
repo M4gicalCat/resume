@@ -14,7 +14,7 @@ await page.addStyleTag({content: 'body, html {font-size: 14px}'})
 await page.pdf({
     displayHeaderFooter: true,
     format: "A4",
-    path: 'index.pdf',
+    path: 'public/resume.pdf',
 })
 await browser.close();
 
