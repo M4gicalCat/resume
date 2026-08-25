@@ -57,7 +57,7 @@
 - Curiosité
 
 ### Loisirs
-- Scoutisme (BAFA complet)
+- Scoutisme (BAFA)
 - Clarinettiste
 - Jeux vidéo
 - Veille technologique
@@ -94,40 +94,26 @@
 #### Contexte et responsabilités
 
 - Spécialisation de développeur fullstack à développeur backend
-- Équipe de 7 développeurs (2 backend) dans un environnement agile scrum
-- Développement, maintenance, amélioration du backend d'un logiciel web de gestion d'agenda, rendez-vous,
-  démarches, réservations pour les collectivités
 - Participation à des réunions métier pour définir des cahiers des charges pour de nouveaux projets
 - Définitions des normes de code et d'architecture du projet
-- Relecture de code
 
 #### Technologies utilisées
 
-- Backend
-  - Node.js (express/TypeScript), PostgreSQL, ElasticSearch, Redis, Git (GitLab), i18n
-- Frontend
-  - React, Redux, React Query
+- Node.js (express/TypeScript), PostgreSQL, ElasticSearch, Redis, Git (GitLab), i18n
 
 #### Projets majeurs
 
 - Réservation de salles
   - Réflexion métier et technique, aide à l'élaboration du cahier des charges
-  - Collaboration avec l'équipe frontend pour le développement de l'entièreté du module
-  - Développement du backend du paramétrage du module (gestion des salles, tarification sur-mesure)
-  - Développement du backend lié à la gestion des réservations et de leur facturation
+  - Développement du paramétrage du module (gestion des salles, ouvertures, etc.)
+  - Développement de la gestion des réservations et de leur facturation
   - Réutilisation de fonctionnalités préexistantes de manière automatisée sous la surcouche du nouveau
     module
 - Statistiques avancées
-  - Développement d'un module (front et back) de tableaux de bord de statistiques dynamiques et
-    personnalisables
-  - Mise à disposition d'une grande quantité de variables, types de graphiques, opérations
-  - Génération d'une requête sql sur-mesure pour récupérer les données correspondantes
+  - Génération de requêtes sql pour afficher des graphiques personnalisés
 - Maintenance du logiciel
   - Participation à la définition de nouvelles normes de code et bonnes pratiques
   - Migration continue de fichiers JavaScript vers TypeScript
-  - Mise en place de nouveaux design patterns
-  - Amélioration de fonctionnalités existantes
-  - Développement de nouvelles fonctionnalités sur des modules existants
   - Résolution de bugs
 
 ### Développeur fullstack - Teams Connect
@@ -146,7 +132,7 @@
 #### Technologies utilisées
 
 - Backend
-  - Node.js (express/TypeScript), TypeORM, WebSockets
+  - Node.js (express/TypeScript), TypeORM, WebSockets, MODX
 - Frontend
   - Application front-office : React
   - Application back-office : HTML, CSS, JavaScript (jQuery)
@@ -158,14 +144,9 @@
   - Développement du back-office permettant la gestion des parties (avant, pendant et après)
 - Back-office
   - Création de templates de parties avec des énigmes prédéfinies, pouvant être géolocalisées
-  - Gestion de plusieurs types d'énigmes (QCM, photo, vidéo, etc.)
-  - Gestion des traductions des énigmes
   - Vérification automatique et par administrateur des réponses envoyées par les équipes en temps réel
 - Front-office
-  - Connexion d'un joueur à une équipe et une partie
+  - Connexion d'un joueur à la partie, gestion en temps réel
   - Affichage des énigmes géolocalisées sur une carte
-  - Affichage de toutes les énigmes dans une liste
   - Visibilité de la géolocalisation des autres équipes à certains moments de la partie
-  - Visibilité du classement des équipes en temps réel
   - Gestion de sauvegardes locales dans le cas de perte de connexion d'un appareil
-  - Gestion des traductions des énigmes
