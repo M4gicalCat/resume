@@ -39,6 +39,7 @@
 <img src="https://resume.pfaisand.fr/images/WebStorm.svg" height="40" alt="WebStorm">
 <img src="https://resume.pfaisand.fr/images/Jira.svg" height="40" alt="Jira">
 <img src="https://resume.pfaisand.fr/images/Confluence.svg" height="40" alt="Confluence">
+<img src="https://resume.pfaisand.fr/images/Claude.svg" height="40" alt="Claude">
 
 ### Langues
 
