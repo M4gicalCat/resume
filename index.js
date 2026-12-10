@@ -14,8 +14,15 @@ await page.addStyleTag({content: 'body, html {font-size: 14px}'})
 await page.pdf({
     displayHeaderFooter: true,
     format: "A4",
-    path: 'public/resume.pdf',
-})
+    path: 'public/resume/en.pdf',
+});
+await page.goto('http://localhost:3000/en.html');
+await page.addStyleTag({content: 'body, html {font-size: 14px}'});
+await page.pdf({
+    displayHeaderFooter: true,
+    format: "A4",
+    path: 'public/resume/en.pdf',
+});
 await browser.close();
 
 server.close();

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Philippe FAISANDIER, TypeScript / Node.js Backend Developer</title>
+  <style>
+    @font-face {
+      font-family: jetBrainsMono;
+      src: url('font/JetBrainsMono-Thin.woff2');
+    }
+
+    body, html {
+      margin: 0;
+      font-family: jetBrainsMono, sans-serif;
+      background: #001111;
+      color: #fff;
+      --icon-size: 1.5em;
+    }
+
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    #container {
+      display: grid;
+      grid-template-columns: 1fr 3fr;
+      grid-template-rows: auto auto;
+      min-height: 100%;
+    }
+
+    #info {
+      grid-column: 2 / 2;
+      grid-row: 1 / 1;
+    }
+
+    #top-left {
+      grid-column: 1 / 1;
+      grid-row: 1 / 1;
+      padding-top: 1.5rem;
+      font-size: .75em;
+      padding-right: 2rem;
+      padding-left: 1rem;
+    }
+
+    #left {
+      background: #003333;
+      color: #fff;
+      grid-column: 1 / 1;
+      grid-row: 2 / 2;
+      padding-left: 1rem;
+    }
+
+    #main {
+      grid-column: 2 / 2;
+      grid-row: 2 / 2;
+      min-height: 1000px;
+      padding: 0 1rem;
+    }
+
+    #about-me {
+      text-align: justify;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .icon-list-item {
+      min-height: var(--icon-size);
+      display: flex;
+      align-items: flex-start;
+      gap: .5rem;
+    }
+
+    .icon > img {
+      width: var(--icon-size);
+      max-width: var(--icon-size);
+      max-height: var(--icon-size);
+    }
+
+    #skills {
+      --icon-size: 2.5rem;
+    }
+
+    .flex-list {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: .5em;
+    }
+
+    #langues > ul > li {
+      margin-top: 1.5rem;
+    }
+
+    .small-title {
+      font-weight: normal;
+      font-size: .9em;
+    }
+
+    h3 {
+      color: #CF8E6D;
+    }
+
+    h4 {
+      margin-bottom: 0.75rem;
+    }
+
+    .tabbed {
+      margin-left: 2.5rem;
+      list-style: initial;
+    }
+
+    .tabbed .tabbed {
+      list-style: square;
+    }
+  </style>
+</head>
+<body>
+<div id="container">
+  <div id="top-left">
+    <ul>
+      <li class="icon-list-item">
+      <span class="icon">
+        <img src="images/map.svg" alt="map icon">
+      </span>
+        73000 Chambéry
+      </li>
+      <li class="icon-list-item">
+      <span class="icon">
+        <img src="images/car.svg" alt="car icon">
+      </span>
+        Driver's licence
+      </li>
+      <li class="icon-list-item">
+      <span class="icon">
+        <img src="images/github.svg" alt="github icon">
+      </span>
+        <a href="https://github.com/M4gicalCat" target="_blank">github.com/M4gicalCat</a>
+      </li>
+      <li class="icon-list-item">
+      <span class="icon">
+        <img src="images/link.svg" alt="link icon">
+      </span>
+        <a href="https://pfaisand.fr" target="_blank">https://pfaisand.fr</a>
+      </li>
+      <li class="icon-list-item">
+      <span class="icon">
+        <img src="images/email.svg" alt="email icon">
+      </span>
+        <a href="mailto:philippefaisandier@gmail.com" target="_blank">philippefaisandier@gmail.com</a>
+      </li>
+      <li class="icon-list-item">
+      <span class="icon">
+        <img src="images/phone.svg" alt="phone icon">
+      </span>
+        <a href="tel:0783616374" target="_blank">+33 7 83 61 63 74</a>
+      </li>
+    </ul>
+  </div>
+  <div id="info">
+    <h1>Philippe Faisandier</h1>
+    <h2><span class="small-title">TypeScript / Node.js</span> Backend Developer</h2>
+  </div>
+  <section id="left">
+    <div id="skills">
+      <h3>Technical abilities</h3>
+      <div class="flex-list">
+        <span class="icon" title="TypeScript"><img src="images/TS.svg" alt="TypeScript"></span>
+        <span class="icon" title="JavaScript"><img src="images/JS.svg" alt="JavaScript"></span>
+        <span class="icon" title="Node.js"><img src="images/Node.js.svg" alt="Node.js"></span>
+        <span class="icon" title="PostgreSQL"><img src="images/PostgreSQL.svg" alt="PostgreSQL"></span>
+        <span class="icon" title="React"><img src="images/React.svg" alt="React"></span>
+        <span class="icon" title="Git"><img src="images/Git.svg" alt="Git"></span>
+        <span class="icon" title="Nginx"><img src="images/Nginx.svg" alt="Nginx"></span>
+        <span class="icon" title="Linux"><img src="images/Linux.svg" alt="Linux"></span>
+        <span class="icon" title="WebStorm"><img src="images/WebStorm.svg" alt="WebStorm"></span>
+        <span class="icon" title="Jira"><img src="images/Jira.svg" alt="Jira"></span>
+        <span class="icon" title="Confluence"><img src="images/Confluence.svg" alt="Confluence"></span>
+        <span class="icon" title="Claude"><img src="images/Claude.svg" alt="Claude"></span>
+      </div>
+    </div>
+    <div id="langues">
+      <h3>Languages</h3>
+      <ul>
+        <li class="icon-list-item">
+          <span class="icon">
+            <img src="images/french.svg" alt="français">
+          </span>
+          <div>
+            <b>French</b>
+            <ul>
+              <li>Native language</li>
+            </ul>
+          </div>
+        </li>
+        <li class="icon-list-item">
+          <span class="icon">
+            <img src="images/english.svg" alt="anglais">
+          </span>
+          <div>
+            <b>English</b>
+            <ul>
+              <li>Professional</li>
+            </ul>
+          </div>
+        </li>
+        <li class="icon-list-item">
+          <span class="icon">
+            <img src="images/german.svg" alt="allemand">
+          </span>
+          <div>
+            <b>German</b>
+            <ul>
+              <li>Notions</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div id="soft-skills">
+      <h3>Soft skills</h3>
+      <ul>
+        <li>Autonomy</li>
+        <li>Team work</li>
+        <li>Analytical mind</li>
+        <li>Quality driven</li>
+        <li>Curiosity</li>
+      </ul>
+    </div>
+    <div id="loisirs">
+      <h3>Hobbies</h3>
+      <ul>
+        <li>Scouting (BAFA)</li>
+        <li>Clarinetist</li>
+        <li>Video games</li>
+        <li>Technological watch</li>
+      </ul>
+    </div>
+  </section>
+  <section id="main">
+    <h3>About me</h3>
+    <div id="about-me">
+      Experienced backend developer, I support products throughout their entire lifecycle, from requirements definition to deployment.
+      I believe that understanding business needs is essential to shaping a project and delivering appropriate technical solutions.
+      My main drivers are code quality and knowledge sharing, which foster continuous individual and collective improvement.
+      I am looking to contribute my skills to ambitious and challenging projects
+    </div>
+    <h3>Education</h3>
+    <ul>
+      <li>
+        <h4>[Bac +3] Professional Bachelor's degree <span class="small-title">Web and Mobile Projects Technologies</span>
+        </h4>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/calendar.svg" alt="calendar icon">
+          </span>
+          09/2022 -> <b>09/2023</b>
+        </small>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/map.svg" alt="map icon">
+          </span>
+          IUT Belfort-Montbéliard
+        </small>
+        <small class="icon-list-item small">
+            <span class="icon">
+              <img src="images/info.svg" alt="info icon">
+            </span>
+          Apprenticeship
+        </small>
+      </li>
+      <li>
+        <h4>[Bac +2] University Diploma in Computer Science</h4>
+        <small class="icon-list-item small">
+            <span class="icon">
+              <img src="images/calendar.svg" alt="calendar icon">
+            </span>
+          09/2020 -> <b>07/2022</b>
+        </small>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/map.svg" alt="map icon">
+          </span>
+          IUT Belfort-Montbéliard
+        </small>
+      </li>
+      <li>
+        <h4>Scientific Baccalaureate <span class="small-title">Mathematics Specialization</span></h4>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/calendar.svg" alt="calendar icon">
+          </span>
+          <b>2020</b>
+        </small>
+      </li>
+    </ul>
+    <h3>Experience</h3>
+    <ul>
+      <li>
+        <h4>Backend Developer - Synbird <span class="small-title">Apprenticeship -> Permanent position</span></h4>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/calendar.svg" alt="calendar icon">
+          </span>
+          09/2022 -> Now
+        </small>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/map.svg" alt="map icon">
+          </span>
+          73000 Chambéry
+        </small>
+        <div>
+          <div class="icon-list-item small">
+            <span class="icon">
+              <img src="images/star.svg" alt="star icon">
+            </span>
+            Context and responsibilities
+          </div>
+          <ul class="tabbed">
+            <li>Specialization from fullstack developer to backend developer</li>
+            <li>Participated in business meetings to define requirements specifications for new features</li>
+            <li>Established project-wide coding standards and software architecture guidelines</li>
+          </ul>
+        </div>
+        <div>&nbsp;</div>
+        <div>
+          <div class="icon-list-item small">
+            <span class="icon">
+              <img src="images/star.svg" alt="star icon">
+            </span>
+            Stack
+          </div>
+          <ul class="tabbed">
+            <li>Node.js (express/TypeScript), PostgreSQL, ElasticSearch, Redis, Git (GitLab), i18n</li>
+          </ul>
+        </div>
+        <div>&nbsp;</div>
+        <div>
+          <div class="icon-list-item small">
+            <span class="icon">
+              <img src="images/star.svg" alt="star icon">
+            </span>
+            Major projects
+          </div>
+          <ul class="tabbed">
+            <li>
+              Room reservation
+              <ul class="tabbed">
+                <li>Contribution to business and technical analysis and project requirements definition</li>
+                <li>Implemented the module's configuration (room management, openings, etc.)</li>
+                <li>Implemented booking management and billing feature</li>
+                <li>Automated the reuse of existing features through a newly created abstraction layer</li>
+              </ul>
+            </li>
+            <li>
+              Advanced statistics
+              <ul class="tabbed">
+                <li>SQL queries generation to generate customized charts and visualizations</li>
+              </ul>
+            </li>
+            <li>
+              Software maintenance
+              <ul class="tabbed">
+                <li>Contributed to defining new coding standards and best practices</li>
+                <li>Continuously migrated JavaScript files to TypeScript</li>
+                <li>Bug resolution</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <h4>Fullstack Developer - Teams Connect <span class="small-title">Internship</span></h4>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/calendar.svg" alt="calendar icon">
+          </span>
+          04/2022 -> 07/2022
+        </small>
+        <small class="icon-list-item small">
+          <span class="icon">
+            <img src="images/map.svg" alt="map icon">
+          </span>
+          74000 Annecy
+        </small>
+        <div>
+          <div class="icon-list-item small">
+            <span class="icon">
+              <img src="images/star.svg" alt="star icon">
+            </span>
+            Context and responsibilities
+          </div>
+          <ul class="tabbed">
+            <li>Only developer of the company</li>
+            <li>Worked within the constraint of using the MODX CMS for the back office.</li>
+          </ul>
+        </div>
+        <div>&nbsp;</div>
+        <div>
+          <div class="icon-list-item small">
+            <span class="icon">
+              <img src="images/star.svg" alt="star icon">
+            </span>
+            Stack
+          </div>
+          <ul class="tabbed">
+            <li>Backend:
+              <ul class="tabbed">
+                <li>Node.js (express/TypeScript), TypeORM, WebSockets, MODX</li>
+              </ul>
+            </li>
+            <li>Frontend:
+              <ul class="tabbed">
+                <li>Front-office application: React</li>
+                <li>Back-office application: HTML, CSS, JavaScript (jQuery)</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        <div>&nbsp;</div>
+        <div>
+          <div class="icon-list-item small">
+            <span class="icon">
+              <img src="images/star.svg" alt="star icon">
+            </span>
+            Project
+          </div>
+          <ul class="tabbed">
+            <li>General idea:
+              <ul class="tabbed">
+                <li>Developed an urban rally application.</li>
+                <li>Developed a back-office system to manage game sessions throughout their entire lifecycle (setup, live management and post-event activities)</li>
+              </ul>
+            </li>
+            <li>Back-office:
+              <ul class="tabbed">
+                <li>Created game session templates with predefined, geolocated riddles</li>
+                <li>Implemented real-time answer validation, combining automated checks with administrator review of team submissions
+                </li>
+              </ul>
+            </li>
+            <li>Front-office:
+              <ul class="tabbed">
+                <li>Implemented player session access, real-time game management</li>
+                <li>Displayed geolocated riddles on an interactive map</li>
+                <li>Enabled visibility of other teams' locations at specific timings during the game</li>
+                <li>Implemented local data storage to preserve game progress when a device loses its connection</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
